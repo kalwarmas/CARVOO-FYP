@@ -87,7 +87,7 @@ CARVOO/
 │   ├── lib/services/        API, auth, ride, location and search services
 │   └── test/                Flutter widget/service tests
 ├── web-app/                 Isolated web build script and web bootstrap
-├── assets/                  Application, documentation, and actual screenshots
+├── assets/                  CARVOO logos and documentation artwork
 ├── .github/workflows/       Release and security workflows
 ├── render.yaml              Render service blueprint
 ├── README.md
