@@ -1,0 +1,99 @@
+# =========================
+# CARVOO Monorepo .gitignore
+# =========================
+
+# Secrets and local configuration
+/.env
+/.env.*
+!/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors and operating systems
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+Thumbs.db
+Desktop.ini
+
+# Node.js
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ─────────────── BACKEND ───────────────
+backend/coverage/
+backend/logs/
+
+# ─────────────── FRONTEND ───────────────
+# Flutter / Dart
+**/.dart_tool/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/.fvm/
+frontend/analysis.txt
+frontend/fix_buttons.py
+frontend/.metadata
+frontend/coverage/
+
+# Android generated
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/key.properties
+frontend/android/app/google-services.json
+frontend/android/app/*.jks
+
+# iOS generated
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/ios/Flutter/.last_build_id
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/ephemeral/
+
+# ─────────────── GENERAL ───────────────
+**/build/
+**/dist/
+**/coverage/
+# Existing captures contain account identifiers and pre-rebrand UI.
+/assets/screenshots/
+*.log
+*.tmp
+*.swp
+*.bak
+*.pyc
+*.class
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.lockb
+
+# Local test and tool output
+.pytest_cache/
+.cache/
+
+# Test/debug scripts
+backend/test_*.js
+backend/debug_*.js

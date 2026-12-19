@@ -1,0 +1,52 @@
+{
+  "name": "carvoo-backend",
+  "version": "1.0.0",
+  "description": "CARVOO backend API – real-time ride-sharing server for students built with Node.js, Express, MongoDB, and Socket.IO.",
+  "main": "server.js",
+  "scripts": {
+    "validate-env": "node scripts/validate-env.js",
+    "prestart": "node scripts/validate-env.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "keywords": [
+    "ridesharing",
+    "carpooling",
+    "nodejs",
+    "express",
+    "socket.io",
+    "mongodb"
+  ],
+  "author": "Priyanshu Sharan",
+  "license": "MIT",
+  "homepage": "https://github.com/priyanshusharan-cmd/carvoo#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/priyanshusharan-cmd/carvoo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/priyanshusharan-cmd/carvoo/issues"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.5",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.5.0",
+    "morgan": "^1.10.1",
+    "sanitize-html": "^2.17.4",
+    "socket.io": "^4.8.3",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "mongodb-memory-server": "^11.2.0",
+    "socket.io-client": "^4.8.3",
+    "supertest": "^7.2.2"
+  }
+}
